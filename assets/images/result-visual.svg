@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" fill="none" role="img" aria-label="Ilustrasi Gaya Belajar Visual">
+  <rect width="320" height="240" rx="18" fill="#EEF2FF"/>
+  <circle cx="62" cy="54" r="30" fill="#E0E7FF"/>
+  <circle cx="268" cy="186" r="36" fill="#DDD6FE"/>
+
+  <!-- Main Mind Map Board -->
+  <rect x="48" y="42" width="224" height="152" rx="16" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="2"/>
+  <rect x="66" y="60" width="68" height="12" rx="6" fill="#E0E7FF"/>
+  <circle cx="246" cy="66" r="6" fill="#A5B4FC"/>
+  <circle cx="228" cy="66" r="6" fill="#FDE68A"/>
+
+  <!-- Mind Map Nodes -->
+  <path d="M160 116L106 144M160 116L214 144M160 116V84" stroke="#94A3B8" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="128" y="100" width="64" height="32" rx="10" fill="#5046E5"/>
+  <rect x="142" y="113" width="36" height="6" rx="3" fill="#FFFFFF"/>
+
+  <rect x="70" y="142" width="68" height="32" rx="9" fill="#E0E7FF" stroke="#818CF8" stroke-width="1.5"/>
+  <rect x="84" y="155" width="40" height="6" rx="3" fill="#5046E5"/>
+
+  <rect x="182" y="142" width="68" height="32" rx="9" fill="#D1FAE5" stroke="#34D399" stroke-width="1.5"/>
+  <rect x="196" y="155" width="40" height="6" rx="3" fill="#059669"/>
+
+  <rect x="126" y="62" width="68" height="24" rx="8" fill="#FEF3C7" stroke="#FBBF24" stroke-width="1.5"/>
+  <rect x="140" y="71" width="40" height="6" rx="3" fill="#D97706"/>
+
+  <!-- Highlighter accent -->
+  <rect x="228" y="164" width="52" height="14" rx="7" transform="rotate(-18 228 164)" fill="#F59E0B"/>
+  <rect x="218" y="170" width="14" height="10" rx="3" transform="rotate(-18 218 170)" fill="#FDE68A"/>
+</svg>

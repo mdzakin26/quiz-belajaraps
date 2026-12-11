@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 400" fill="none" role="img" aria-label="Ilustrasi dua pelajar berdiskusi dan belajar bersama di meja belajar">
+  <rect width="520" height="400" rx="24" fill="#F1F5FB"/>
+  <circle cx="96" cy="72" r="44" fill="#E0E7FF" opacity="0.65"/>
+  <circle cx="430" cy="316" r="56" fill="#D1FAE5" opacity="0.55"/>
+
+  <!-- Window -->
+  <rect x="392" y="42" width="88" height="106" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="402" y="52" width="31" height="40" rx="4" fill="#E0F2FE"/>
+  <rect x="439" y="52" width="31" height="40" rx="4" fill="#E0F2FE"/>
+  <rect x="402" y="98" width="31" height="40" rx="4" fill="#E0F2FE"/>
+  <rect x="439" y="98" width="31" height="40" rx="4" fill="#E0F2FE"/>
+
+  <!-- Bookshelf left -->
+  <rect x="42" y="64" width="68" height="10" rx="4" fill="#CBD5E1"/>
+  <rect x="48" y="34" width="12" height="30" rx="2" fill="#818CF8"/>
+  <rect x="63" y="40" width="10" height="24" rx="2" fill="#34D399"/>
+  <rect x="76" y="32" width="14" height="32" rx="2" fill="#FBBF24"/>
+  <circle cx="98" cy="54" r="8" fill="#A7F3D0"/>
+
+  <!-- Floating study icons -->
+  <!-- Lightbulb -->
+  <circle cx="258" cy="64" r="24" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <path d="M258 50a10 10 0 0 0-6 18v3h12v-3a10 10 0 0 0-6-18Z" fill="#FDE68A" stroke="#D97706" stroke-width="1.8" stroke-linejoin="round"/>
+  <line x1="254" y1="75" x2="262" y2="75" stroke="#D97706" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Mind map card -->
+  <rect x="142" y="54" width="62" height="44" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <circle cx="173" cy="70" r="6" fill="#5046E5"/>
+  <circle cx="157" cy="86" r="4.5" fill="#A5B4FC"/>
+  <circle cx="189" cy="86" r="4.5" fill="#34D399"/>
+  <path d="M169 74l-9 9M177 74l9 9" stroke="#94A3B8" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- Audio / video card -->
+  <rect x="308" y="54" width="64" height="44" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <path d="M324 80v-4a12 12 0 0 1 24 0v4" stroke="#5046E5" stroke-width="2.4" stroke-linecap="round"/>
+  <rect x="320" y="77" width="6" height="10" rx="3" fill="#5046E5"/>
+  <rect x="346" y="77" width="6" height="10" rx="3" fill="#5046E5"/>
+
+  <!-- Open book floating -->
+  <rect x="218" y="108" width="52" height="34" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <path d="M244 116v18M226 118c6 0 12 1 18 3m18-3c-6 0-12 1-18 3" stroke="#5046E5" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Sparkle dots -->
+  <circle cx="122" cy="112" r="4" fill="#818CF8"/>
+  <circle cx="298" cy="126" r="4" fill="#34D399"/>
+  <circle cx="380" cy="128" r="3.5" fill="#F59E0B"/>
+
+  <!-- Chairs back -->
+  <rect x="94" y="216" width="54" height="68" rx="14" fill="#818CF8"/>
+  <rect x="372" y="216" width="54" height="68" rx="14" fill="#6366F1"/>
+
+  <!-- Left student -->
+  <ellipse cx="164" cy="340" rx="34" ry="8" fill="#CBD5E1" opacity="0.5"/>
+  <path d="M132 230c0-20 14-34 32-34s32 14 32 34v40h-64v-40Z" fill="#E2E8F0"/>
+  <path d="M136 226c0-16 12-28 28-28s28 12 28 28v44h-56v-44Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <!-- Left student trousers -->
+  <path d="M134 270h62l8 62h-26l-10-40-10 40h-26l2-62Z" fill="#64748B"/>
+  <!-- Left student head & hair -->
+  <circle cx="164" cy="170" r="22" fill="#FDE2C8"/>
+  <path d="M142 168c0-14 10-24 23-24 12 0 21 9 22 21-7-5-16-6-26-4-7 2-14 6-19 7Z" fill="#1E293B"/>
+  <circle cx="141" cy="166" r="8" fill="#1E293B"/>
+  <!-- Glasses / face -->
+  <circle cx="169" cy="171" r="1.8" fill="#1E293B"/>
+  <path d="M163 179c3 2 7 2 10 0" stroke="#9A3412" stroke-width="1.6" stroke-linecap="round"/>
+  <!-- Arm reaching laptop -->
+  <path d="M178 224l36 24" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="216" cy="248" r="6" fill="#FDE2C8"/>
+
+  <!-- Right student (hijab) -->
+  <ellipse cx="356" cy="340" rx="34" ry="8" fill="#CBD5E1" opacity="0.5"/>
+  <path d="M324 230c0-20 14-34 32-34s32 14 32 34v40h-64v-40Z" fill="#5046E5"/>
+  <path d="M324 270h64l2 62h-68l2-62Z" fill="#0F766E"/>
+  <!-- Hijab & face -->
+  <path d="M332 174c0-18 11-30 25-30s26 12 26 30v26c0 6-6 10-12 10h-27c-7 0-12-4-12-10v-26Z" fill="#A7F3D0"/>
+  <circle cx="354" cy="172" r="17" fill="#FDE2C8"/>
+  <path d="M337 166c5-8 14-12 24-12 6 0 11 2 14 6-6-2-14-2-21 1-6 2-12 5-17 5Z" fill="#6EE7B7"/>
+  <circle cx="348" cy="172" r="1.8" fill="#1E293B"/>
+  <path d="M346 180c3 2 7 2 9 0" stroke="#9A3412" stroke-width="1.6" stroke-linecap="round"/>
+  <!-- Arm with pen -->
+  <path d="M336 226l-34 22" stroke="#5046E5" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="300" cy="249" r="6" fill="#FDE2C8"/>
+
+  <!-- Desk -->
+  <rect x="64" y="254" width="392" height="16" rx="8" fill="#D99B66"/>
+  <rect x="92" y="270" width="14" height="72" rx="4" fill="#B77B4B"/>
+  <rect x="414" y="270" width="14" height="72" rx="4" fill="#B77B4B"/>
+
+  <!-- Laptop -->
+  <path d="M210 212h62l-8 42h-62l8-42Z" fill="#334155"/>
+  <rect x="215" y="218" width="50" height="28" rx="3" fill="#E0E7FF"/>
+  <rect x="196" y="250" width="76" height="4" rx="2" fill="#475569"/>
+
+  <!-- Notebook & Cup on desk -->
+  <rect x="288" y="246" width="48" height="8" rx="3" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="358" y="232" width="16" height="22" rx="3" fill="#FDE68A"/>
+  <rect x="392" y="228" width="22" height="26" rx="4" fill="#99F6E4"/>
+  <path d="M398 228c-4-10-12-14-12-20 8 0 14 6 16 14M404 228c2-12 10-18 14-22 2 8-4 16-10 22" fill="#34D399"/>
+</svg>
